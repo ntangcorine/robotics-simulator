@@ -5,6 +5,8 @@ build/
 out/
 .metadata/
 .settings/
+**/.settings/
+robotsim4.zip
 desktop.ini
 Thumbs.db
 .DS_Store
