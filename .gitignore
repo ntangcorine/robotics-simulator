@@ -1,0 +1,10 @@
+*.class
+bin/
+**/bin/
+build/
+out/
+.metadata/
+.settings/
+desktop.ini
+Thumbs.db
+.DS_Store
