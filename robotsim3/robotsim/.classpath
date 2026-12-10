@@ -7,7 +7,7 @@
 	</classpathentry>
 	<classpathentry kind="src" path="robotsim/src"/>
 	<classpathentry kind="lib" path="robotsim/libs/canvas-viewer.jar"/>
-	<classpathentry kind="lib" path="C:/Users/ntang/Downloads/robotsim3/robotsim/robotsim/libs/jheaps-0.14.jar"/>
-	<classpathentry kind="lib" path="C:/Users/ntang/Downloads/robotsim3/robotsim/robotsim/libs/jgrapht-core-1.5.2.jar"/>
+	<classpathentry kind="lib" path="robotsim/libs/jheaps-0.14.jar"/>
+	<classpathentry kind="lib" path="robotsim/libs/jgrapht-core-1.5.2.jar"/>
 	<classpathentry kind="output" path="robotsim/bin"/>
 </classpath>
